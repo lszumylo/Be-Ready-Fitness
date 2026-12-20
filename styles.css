@@ -226,5 +226,5 @@ button { font: inherit; color: inherit; cursor: pointer; }
   max-width: var(--max); margin: 0 auto; padding: 22px 24px;
 }
 @media (min-width: 640px) { .footer-inner { padding-left: 7%; padding-right: 7%; } }
-.site-footer address { font-size: 10px; line-height: 15px; font-weight: 800; font-style: normal; letter-spacing: .12em; color: #bfbfbf; }
+.site-footer address { font-size: 10px; line-height: 15px; font-weight: 400; font-style: normal; letter-spacing: .12em; color: #bfbfbf; }
 .site-footer p { font-size: 10px; line-height: 15px; letter-spacing: .08em; color: #bfbfbf; }
