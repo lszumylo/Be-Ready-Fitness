@@ -14,7 +14,6 @@
 <body>
 
 <section id="top" class="hero">
-  <!-- Hero photo: save it as assets/hero.png. If it's missing, the dark gradient shows instead. -->
   <img class="hero-img" src="assets/hero.png" alt="" fetchpriority="high" onerror="this.remove()">
   <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -26,11 +25,14 @@
         <span class="logo-bottom">Fitness</span>
       </span>
     </a>
+
     <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href="#coaches" class="nav-link">Coaches</a>
       <a href="#contact" class="btn btn-red">Start a Conversation<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
     </nav>
+
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
       <a href="#coaches" class="mobile-link">Coaches</a>
       <a href="#contact" class="mobile-link mobile-cta">Start a Conversation<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -106,10 +108,13 @@
         <h2 class="section-heading">What are you<br><span class="red">getting ready for?</span></h2>
         <div class="contact-side">
           <p>Reach out to Jeff to talk about your goals and find the best way to begin.</p>
-          <!-- Swap this mailto link for your JotForm embed or link when it's ready -->
-          <a href="mailto:bereadyfitnessbedford@gmail.com?subject=Consultation%20inquiry" class="btn btn-red">Start a Conversation<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a href="https://form.jotform.com/263557602831156" target="_blank" rel="noopener noreferrer" class="btn btn-red">
+            Start a Conversation
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
         </div>
       </div>
+
       <ul class="benefits">
         <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>One-on-one attention</li>
         <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Clear, personal plan</li>
@@ -129,24 +134,41 @@
         <span class="logo-bottom">Fitness</span>
       </span>
     </a>
+
     <address>200 Great Road, Suite 3A · Bedford, MA</address>
-    
+
     <p>© <span id="year">2026</span> Be Ready Fitness · Website strategy by <a href="https://www.uxgaps.com/" target="_blank" rel="noopener noreferrer">UX Gaps</a></p>
   </div>
 </footer>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+
   var btn = document.getElementById('menu-btn');
   var menu = document.getElementById('mobile-nav');
+
   function setMenu(open) {
     menu.hidden = !open;
     btn.setAttribute('aria-expanded', String(open));
     btn.textContent = open ? 'Close' : 'Menu';
   }
-  btn.addEventListener('click', function () { setMenu(menu.hidden); });
-  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-  menu.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setMenu(false); btn.focus(); } });
+
+  btn.addEventListener('click', function () {
+    setMenu(menu.hidden);
+  });
+
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false);
+  });
+
+  menu.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      setMenu(false);
+      btn.focus();
+    }
+  });
 </script>
+
 </body>
 </html>
+
